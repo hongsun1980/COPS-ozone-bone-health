@@ -1,0 +1,10 @@
+script,status,validation_note
+05_table1_baseline_characteristics.R,PASS,"Previously runtime validated; exports DOCX and CSV"
+07_supplementary_figure_s1_lag0_by_sex.R,PASS,"Ran with restricted workspace; exported PDF and curve CSV"
+08_supplementary_figure_s2_crossbasis_df.R,PASS,"Ran with restricted workspace; exported PDF and curve CSV"
+09_supplementary_figure_s3_overall_cumulative.R,PASS,"Ran with restricted workspace; exported PDF and curve CSV"
+10_supplementary_figure_s8_mediation_df.R,PASS,"Ran with restricted workspace using 1000 simulations; exported PDF and result CSV"
+11_supplementary_figure_s9_exposure_windows.R,PASS,"Ran with restricted workspace; exported PDF and curve CSV"
+12_supplementary_table_s1_hormone_exclusion.R,PASS,"Ran with restricted workspace using 1000 simulations; exported DOCX and result CSV"
+archive/optional_sex_stratified_biomarker_table.R,PASS,"Ran with restricted workspace; exported DOCX"
+archive/legacy_osteopenia_mediation_table.R,PASS,"Ran with restricted workspace; exported DOCX"
